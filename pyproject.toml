@@ -40,6 +40,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://www.bullmodel.com/"
+PyPI = "https://pypi.org/project/bullmodel-mcp/"
 Repository = "https://github.com/BullModel/bullmodel-mcp-py"
 "Live Pricing" = "https://www.bullmodel.com/compare/"
 Benchmarks = "https://www.bullmodel.com/benchmarks/"
