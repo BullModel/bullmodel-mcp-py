@@ -1,31 +1,35 @@
-# bullmodel-mcp-py
+# bullmodel-mcp
 
 ![BullModel Live Pricing](https://www.bullmodel.com/badges/bullmodel-live.svg)
 
-Zero-dependency **Python / `uvx` MCP server** for [BullModel](https://www.bullmodel.com/) — check live token rates across 246+ models, compare measured throughput (`tok/s`), simulate `$1` token budgets, and generate ready-to-paste client configs for Claude Code, Codex CLI, OpenCode, Cline, Cursor, Python SDKs, LiteLLM, and LangChain.
+Zero-dependency **Python / `uvx` MCP server** for [BullModel](https://www.bullmodel.com/) — inspect live token pricing across 246+ models, compare measured throughput (`tok/s`), simulate `$1` token budgets, and generate ready-to-paste configs for Claude Code, Codex CLI, OpenCode, Cline, Cursor, Python SDKs, LiteLLM, and LangChain.
 
-## Quick Run (`uvx`)
+## Quick Run (`uvx` / `pip`)
+
+### MCP Client Config (`uvx`)
 
 ```json
 {
   "mcpServers": {
     "bullmodel": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/BullModel/bullmodel-mcp-py",
-        "bullmodel-mcp"
-      ]
+      "args": ["bullmodel-mcp"]
     }
   }
 }
 ```
 
-Or run directly via Python / pip:
+### Direct Install (`pip` / `uv`)
 
 ```bash
-pip install git+https://github.com/BullModel/bullmodel-mcp-py
+pip install bullmodel-mcp
 bullmodel-mcp
+```
+
+Or run directly without pre-installing:
+
+```bash
+uvx bullmodel-mcp
 ```
 
 ## Available Tools
@@ -41,3 +45,4 @@ bullmodel-mcp
 - Live Benchmarks: https://www.bullmodel.com/benchmarks/
 - Get an API Key (GitHub / Google / Email): https://www.bullmodel.com/console/sign-in
 - Node.js (`npx`) MCP Server: https://github.com/BullModel/bullmodel-mcp
+- n8n Community Node (`n8n-nodes-bullmodel`): https://www.npmjs.com/package/n8n-nodes-bullmodel
